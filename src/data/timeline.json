@@ -1,0 +1,157 @@
+{
+ "fps": 30,
+ "scenes": {
+  "s1_giris": {
+   "duration": 33.3,
+   "cues": [
+    0.7,
+    7.66,
+    11.9,
+    19.1,
+    24.46
+   ],
+   "markers": {
+    "boyun": 13.66,
+    "bel": 14.54,
+    "bilek": 15.42,
+    "kucuk": 25.74
+   },
+   "speechEnd": 32.3,
+   "start": 0.0
+  },
+  "s2_hedefler": {
+   "duration": 28.033333333333335,
+   "cues": [
+    0.7,
+    3.98,
+    6.78,
+    10.46,
+    14.06,
+    17.42,
+    22.14
+   ],
+   "markers": {},
+   "speechEnd": 27.02,
+   "start": 33.3
+  },
+  "s3_sandalye": {
+   "duration": 37.0,
+   "cues": [
+    0.7,
+    9.02,
+    16.86,
+    20.58,
+    27.58
+   ],
+   "markers": {
+    "ayak": 10.54,
+    "diz": 12.54,
+    "bosluk": 25.22,
+    "yasla": 31.46,
+    "yastik": 34.14
+   },
+   "speechEnd": 35.98,
+   "start": 61.333
+  },
+  "s4_ekran": {
+   "duration": 31.066666666666666,
+   "cues": [
+    0.7,
+    2.54,
+    12.7,
+    17.94,
+    23.34
+   ],
+   "markers": {
+    "olcu": 10.14,
+    "ustkenar": 13.74,
+    "pencere": 25.1
+   },
+   "speechEnd": 30.06,
+   "start": 98.333
+  },
+  "s5_klavye": {
+   "duration": 22.5,
+   "cues": [
+    0.7,
+    3.1,
+    9.42,
+    14.06
+   ],
+   "markers": {
+    "aci": 7.42,
+    "uzanarak": 16.7
+   },
+   "speechEnd": 21.5,
+   "start": 129.4
+  },
+  "s6_hareket": {
+   "duration": 28.766666666666666,
+   "cues": [
+    0.7,
+    6.14,
+    11.58,
+    20.7
+   ],
+   "markers": {
+    "ilke": 3.1,
+    "k20dk": 15.22,
+    "k6m": 16.74,
+    "k20sn": 18.67,
+    "esneyin": 24.9,
+    "yuru": 25.98,
+    "su": 26.66
+   },
+   "speechEnd": 27.74,
+   "start": 151.9
+  },
+  "s7_senaryo": {
+   "duration": 42.36666666666667,
+   "cues": [
+    0.7,
+    9.42,
+    23.42,
+    29.26,
+    31.9,
+    34.78
+   ],
+   "markers": {
+    "elif": 2.78,
+    "sizce": 12.22,
+    "pahali": 36.06,
+    "pause1": 17.34
+   },
+   "speechEnd": 41.34,
+   "start": 180.667
+  },
+  "s8_kapanis": {
+   "duration": 33.06666666666667,
+   "cues": [
+    0.7,
+    1.9,
+    3.82,
+    5.26,
+    8.22,
+    10.46,
+    20.94
+   ],
+   "markers": {
+    "saglikli": 25.74,
+    "pause5": 19.66
+   },
+   "speechEnd": 28.06,
+   "start": 223.033
+  }
+ },
+ "order": [
+  "s1_giris",
+  "s2_hedefler",
+  "s3_sandalye",
+  "s4_ekran",
+  "s5_klavye",
+  "s6_hareket",
+  "s7_senaryo",
+  "s8_kapanis"
+ ],
+ "total": 256.1
+}

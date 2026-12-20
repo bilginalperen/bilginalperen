@@ -1,0 +1,7 @@
+node_modules/
+dist/
+output/frames/
+*.log
+audio/narration.wav
+audio/_narration_raw.wav
+output/project/

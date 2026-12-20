@@ -1,0 +1,125 @@
+{
+ "s4_ekran": {
+  "duration": 29.39,
+  "cues": [
+   0,
+   1.84,
+   12.0,
+   17.24,
+   22.64
+  ],
+  "markers": {
+   "olcu": 9.44,
+   "ustkenar": 13.04,
+   "pencere": 24.4
+  }
+ },
+ "s1_giris": {
+  "duration": 31.72,
+  "cues": [
+   0,
+   6.96,
+   11.2,
+   18.4,
+   23.76
+  ],
+  "markers": {
+   "boyun": 12.96,
+   "bel": 13.84,
+   "bilek": 14.72,
+   "kucuk": 25.04
+  }
+ },
+ "s2_hedefler": {
+  "duration": 26.4,
+  "cues": [
+   0,
+   3.28,
+   6.08,
+   9.76,
+   13.36,
+   16.72,
+   21.44
+  ],
+  "markers": {}
+ },
+ "s3_sandalye": {
+  "duration": 35.4,
+  "cues": [
+   0,
+   8.32,
+   16.16,
+   19.88,
+   26.88
+  ],
+  "markers": {
+   "ayak": 9.84,
+   "diz": 11.84,
+   "bosluk": 24.52,
+   "yasla": 30.76,
+   "yastik": 33.44
+  }
+ },
+ "s5_klavye": {
+  "duration": 20.9,
+  "cues": [
+   0,
+   2.4,
+   8.72,
+   13.36
+  ],
+  "markers": {
+   "aci": 6.72,
+   "uzanarak": 16.0
+  }
+ },
+ "s6_hareket": {
+  "duration": 27.2,
+  "cues": [
+   0,
+   5.44,
+   10.88,
+   20.0
+  ],
+  "markers": {
+   "ilke": 2.4,
+   "k20dk": 14.52,
+   "k6m": 16.04,
+   "k20sn": 17.97,
+   "esneyin": 24.2,
+   "yuru": 25.28,
+   "su": 25.96
+  }
+ },
+ "s7_senaryo": {
+  "duration": 34.8,
+  "cues": [
+   0,
+   8.72,
+   16.72,
+   22.56,
+   25.2,
+   28.08
+  ],
+  "markers": {
+   "elif": 2.08,
+   "sizce": 11.52,
+   "pahali": 29.36
+  }
+ },
+ "s8_kapanis": {
+  "duration": 26.3,
+  "cues": [
+   0,
+   1.2,
+   3.12,
+   4.56,
+   7.52,
+   9.76,
+   19.04
+  ],
+  "markers": {
+   "saglikli": 23.84
+  }
+ }
+}
