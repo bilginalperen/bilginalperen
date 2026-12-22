@@ -1,0 +1,16 @@
+{
+  "name": "son-cicek",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "Son Çiçek - Çorum'da geçen kısa 3D film (Three.js)",
+  "scripts": {
+    "still": "node scripts/render.mjs still",
+    "render": "node scripts/render.mjs final"
+  },
+  "dependencies": {
+    "@fontsource/cinzel": "^5.3.1",
+    "@fontsource/oswald": "^5.3.1",
+    "three": "^0.188.0"
+  }
+}

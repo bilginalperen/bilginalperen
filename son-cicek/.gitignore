@@ -1,0 +1,5 @@
+node_modules/
+output/frames/
+output/stills/
+output/video.mp4
+output/*.png
