@@ -1,0 +1,4 @@
+{ "scenes": [
+ {"id":"s1","dur":24,"tr":"bubble"}, {"id":"s2","dur":28,"tr":"bubble"}, {"id":"s3","dur":34,"tr":"cloud"},
+ {"id":"s4","dur":32,"tr":"cloud"}, {"id":"s5","dur":30,"tr":"dark"}, {"id":"s6","dur":36,"tr":"cloud"},
+ {"id":"s7","dur":28,"tr":"snow"}, {"id":"s8","dur":38,"tr":"bubble"}, {"id":"s9","dur":12,"tr":"drop"}, {"id":"s10","dur":23} ] }

@@ -1,0 +1,12 @@
+{
+  "name": "damla-su-dongusu",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Damla'nın Yolculuğu - 6-9 yaş için sözsüz su döngüsü çizgi filmi",
+  "scripts": {
+    "sheet": "node src/render.js sheet",
+    "render": "node src/render.js",
+    "audio": "python3 src/audio.py"
+  },
+  "dependencies": { "@napi-rs/canvas": "^1.0.0" }
+}
